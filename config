@@ -1,0 +1,36 @@
+# ~/.config/ghostty/config
+# Void Linux — Ghostty Theme
+
+background = #111111
+foreground = #D5E3E9
+selection-background = #343434
+selection-foreground = #E6F4FA
+cursor-color = #35C77A
+cursor-text = #080D12
+
+# Normal colors
+palette = 0=#101820
+palette = 1=#D65C69
+palette = 2=#35C77A
+palette = 3=#B8C76A
+palette = 4=#48A9E8
+palette = 5=#A58BD4
+palette = 6=#42C5C7
+palette = 7=#A9BBC6
+
+# Bright colors
+palette = 8=#526574
+palette = 9=#F07882
+palette = 10=#55E695
+palette = 11=#D3DF83
+palette = 12=#70BEFF
+palette = 13=#BCA8F0
+palette = 14=#65E0DE
+palette = 15=#E5F0F4
+
+font-family = "Iosevka Term"
+font-size = 14
+window-padding-x = 12
+window-padding-y = 10
+cursor-style = block
+window-decoration = server
